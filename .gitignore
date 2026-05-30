@@ -1,0 +1,30 @@
+# IDE and OS files
+.idea/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.private
+
+# General
+.DS_Store
+Thumbs.db
+
+# Node.js server
+server/node_modules/
+server/dist/
+server/npm-debug.log
+server/yarn-error.log
+server/.env
+
+# React Native client
+client/node_modules/
+client/.expo/
+client/dist/
+client/npm-debug.log
+client/yarn-error.log
+client/web-build/
+client/coverage/
+client/.env
